@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block title %}Order #{{ order.pk }} | FoodHub{% endblock %}
+{% block content %}<h1>Order #{{ order.pk }}</h1><p><strong>Status:</strong> {{ order.status }}</p><p><strong>Delivery address:</strong> {{ order.delivery_address }}</p><p><strong>Phone:</strong> {{ order.phone }}</p>
+<table class="table"><thead><tr><th>Food</th><th>Quantity</th><th>Unit price</th><th>Subtotal</th></tr></thead><tbody>
+{% for line in order.items.all %}<tr><td>{{ line.food_item.name }}</td><td>{{ line.quantity }}</td><td>৳ {{ line.unit_price }}</td><td>৳ {{ line.subtotal }}</td></tr>{% endfor %}
+</tbody></table><h4 class="text-end">Total: ৳ {{ order.total }}</h4><a href="{% url 'order_history' %}">Back to my orders</a>{% endblock %}

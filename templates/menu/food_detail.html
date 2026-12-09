@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% block title %}{{ item.name }} | FoodHub{% endblock %}
+{% block content %}<div class="row g-4"><div class="col-md-6">
+{% if item.image %}<img src="{{ item.image.url }}" class="img-fluid rounded-4">{% else %}<div class="placeholder-img detail-placeholder">🍲</div>{% endif %}
+</div><div class="col-md-6"><p class="text-muted">{{ item.restaurant.name }}</p><h1>{{ item.name }}</h1><p>{{ item.description }}</p><h3 class="my-3">৳ {{ item.price }}</h3>
+<a class="btn btn-warning btn-lg" href="{% url 'checkout' item.pk %}">Order this food</a>
+{% if user.is_staff %}<div class="mt-4"><a href="{% url 'food_update' item.pk %}">Edit</a> · <a href="{% url 'food_delete' item.pk %}">Delete</a></div>{% endif %}
+</div></div>{% endblock %}

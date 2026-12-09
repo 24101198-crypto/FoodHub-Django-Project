@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% block title %}{{ restaurant.name }} | FoodHub{% endblock %}
+{% block content %}<a href="{% url 'restaurant_list' %}">← All restaurants</a><h1 class="mt-3">{{ restaurant.name }}</h1><p class="text-muted">{{ restaurant.description }}</p><p>{{ restaurant.address }} · {{ restaurant.phone }}</p>
+<h3 class="mt-4">Menu</h3><div class="row g-3">{% for item in items %}<div class="col-md-4"><div class="card h-100">
+{% if item.image %}<img src="{{ item.image.url }}" class="card-img-top food-img">{% else %}<div class="placeholder-img">🍛</div>{% endif %}
+<div class="card-body"><h5>{{ item.name }}</h5><p>{{ item.description|truncatewords:15 }}</p><strong>৳ {{ item.price }}</strong><a class="btn btn-dark btn-sm d-block mt-3" href="{% url 'food_detail' item.pk %}">Order now</a></div></div></div>
+{% empty %}<p>No menu items available.</p>{% endfor %}</div>{% endblock %}

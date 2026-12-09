@@ -1,0 +1,20 @@
+{% extends "base.html" %}{% block title %}FoodHub | Home{% endblock %}
+{% block content %}
+<section class="hero p-5 rounded-4 mb-5">
+ <div class="col-lg-7"><span class="badge bg-warning text-dark mb-3">Fresh · Fast · Convenient</span>
+ <h1 class="display-4 fw-bold">Good food, delivered to your door.</h1>
+ <p class="lead">Discover local restaurants and order your favourites with FoodHub.</p>
+ <a class="btn btn-warning btn-lg" href="{% url 'restaurant_list' %}">Explore restaurants</a></div>
+</section>
+<h2 class="section-title mb-3">Featured restaurants</h2>
+<div class="row g-3 mb-5">{% for r in restaurants %}
+ <div class="col-md-4"><a class="text-decoration-none" href="{% url 'restaurant_detail' r.pk %}"><div class="card h-100 shadow-sm">
+ {% if r.image %}<img src="{{ r.image.url }}" class="card-img-top food-img">{% else %}<div class="placeholder-img">🍴</div>{% endif %}
+ <div class="card-body"><h5 class="text-dark">{{ r.name }}</h5><p class="text-muted mb-0">{{ r.description|truncatewords:16 }}</p></div></div></a></div>
+ {% empty %}<p>No restaurants have been added yet. Create restaurants from the admin panel.</p>{% endfor %}</div>
+<h2 class="section-title mb-3">Popular food</h2><div class="row g-3">{% for item in popular_items %}
+ <div class="col-md-3"><div class="card h-100 shadow-sm">
+ {% if item.image %}<img src="{{ item.image.url }}" class="card-img-top food-img">{% else %}<div class="placeholder-img">🍲</div>{% endif %}
+ <div class="card-body"><h5>{{ item.name }}</h5><p class="text-muted small">{{ item.restaurant.name }}</p><strong>৳ {{ item.price }}</strong><a class="btn btn-dark btn-sm d-block mt-3" href="{% url 'food_detail' item.pk %}">View details</a></div></div></div>
+ {% empty %}<p>No food items available yet.</p>{% endfor %}</div>
+{% endblock %}
