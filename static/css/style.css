@@ -10,3 +10,56 @@ body { background: #fffdf9; color: #242424; }
 .form-panel input, .form-panel select, .form-panel textarea { display:block; width:100%; padding:9px; border:1px solid #ced4da; border-radius:7px; margin-top:5px; }
 .form-panel ul.errorlist { color:#b02a37; }
 footer { margin-top: 50px; }
+
+
+/* ===== FoodHub Colorful Homepage Design ===== */
+
+body {
+    background-color: #fff7ed;
+    color: #292524;
+}
+
+.hero {
+    background: linear-gradient(135deg, #fb923c, #f43f5e, #f97316);
+    color: white;
+    border-radius: 22px;
+    padding: 45px 30px;
+}
+
+.section-title {
+    color: #c2410c;
+    font-weight: 800;
+    margin-bottom: 24px;
+}
+
+.card {
+    background: #ffffff;
+    border: 1px solid #fed7aa;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(194, 65, 12, 0.10);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(194, 65, 12, 0.18);
+}
+
+.food-img {
+    width: 100%;
+    border-radius: 16px;
+    object-fit: cover;
+}
+
+button, input[type="submit"], .btn {
+    background-color: #ea580c;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+ss
+button:hover, input[type="submit"]:hover, .btn:hover {
+    background-color: #c2410c;
+}
