@@ -1,0 +1,179 @@
+[
+{
+  "model": "menu.restaurant",
+  "pk": 1,
+  "fields": {
+    "name": "Foodhub",
+    "description": "Fresh and delicious meals prepared with quality ingredients.",
+    "address": "Dhanmondi",
+    "phone": "0134567890",
+    "image": "restaurants/Food_hub.png",
+    "is_active": true
+  }
+},
+{
+  "model": "menu.restaurant",
+  "pk": 2,
+  "fields": {
+    "name": "Hello Dhaka!",
+    "description": "Good food better life",
+    "address": "Banani",
+    "phone": "0145678902",
+    "image": "restaurants/Food_hub_1.png",
+    "is_active": true
+  }
+},
+{
+  "model": "menu.restaurant",
+  "pk": 3,
+  "fields": {
+    "name": "Food Corner",
+    "description": "Delicious Food for everyone",
+    "address": "Dhanmondi",
+    "phone": "01234558690",
+    "image": "restaurants/Food_hub_2.png",
+    "is_active": true
+  }
+},
+{
+  "model": "menu.restaurant",
+  "pk": 4,
+  "fields": {
+    "name": "Pasta House",
+    "description": "",
+    "address": "Dhanmondi",
+    "phone": "019887765432",
+    "image": "restaurants/Food_hub_3.png",
+    "is_active": true
+  }
+},
+{
+  "model": "menu.restaurant",
+  "pk": 5,
+  "fields": {
+    "name": "Spice Garden",
+    "description": "",
+    "address": "Khilkhet",
+    "phone": "0123498763",
+    "image": "restaurants/Food_hub_4.png",
+    "is_active": true
+  }
+},
+{
+  "model": "menu.fooditem",
+  "pk": 1,
+  "fields": {
+    "restaurant": 1,
+    "name": "Chicken Burger",
+    "description": "Grilled chicken burger with fresh vegetables.",
+    "price": "350.00",
+    "image": "food_items/chicken_burger.jfif",
+    "is_available": true,
+    "created_at": "2026-12-08T16:17:58.056Z"
+  }
+},
+{
+  "model": "menu.fooditem",
+  "pk": 2,
+  "fields": {
+    "restaurant": 2,
+    "name": "Chicken lolipop",
+    "description": "",
+    "price": "249.99",
+    "image": "food_items/lolipop.jfif",
+    "is_available": true,
+    "created_at": "2026-12-09T15:29:58.509Z"
+  }
+},
+{
+  "model": "menu.fooditem",
+  "pk": 3,
+  "fields": {
+    "restaurant": 1,
+    "name": "Loaded Fries",
+    "description": "Real potatoes",
+    "price": "199.00",
+    "image": "food_items/Loaded_fries.jfif",
+    "is_available": true,
+    "created_at": "2026-12-09T15:38:26.879Z"
+  }
+},
+{
+  "model": "menu.fooditem",
+  "pk": 4,
+  "fields": {
+    "restaurant": 3,
+    "name": "Chicken Biryani",
+    "description": "",
+    "price": "300.00",
+    "image": "food_items/chicken_Biryani.jfif",
+    "is_available": true,
+    "created_at": "2026-12-10T15:21:55.057Z"
+  }
+},
+{
+  "model": "menu.fooditem",
+  "pk": 5,
+  "fields": {
+    "restaurant": 3,
+    "name": "French Fries",
+    "description": "",
+    "price": "150.00",
+    "image": "food_items/French_Fies.jfif",
+    "is_available": true,
+    "created_at": "2026-12-10T15:22:19.355Z"
+  }
+},
+{
+  "model": "menu.fooditem",
+  "pk": 6,
+  "fields": {
+    "restaurant": 4,
+    "name": "Garlic Bread",
+    "description": "",
+    "price": "180.00",
+    "image": "food_items/Garlic_Bread.jfif",
+    "is_available": true,
+    "created_at": "2026-12-10T15:22:52.165Z"
+  }
+},
+{
+  "model": "menu.fooditem",
+  "pk": 7,
+  "fields": {
+    "restaurant": 3,
+    "name": "Chicken Pizza",
+    "description": "",
+    "price": "499.00",
+    "image": "food_items/pizza.jfif",
+    "is_available": true,
+    "created_at": "2026-12-10T15:23:30.081Z"
+  }
+},
+{
+  "model": "menu.fooditem",
+  "pk": 8,
+  "fields": {
+    "restaurant": 4,
+    "name": "Alfredo Pasta",
+    "description": "",
+    "price": "350.00",
+    "image": "food_items/alfredo_pasta.jfif",
+    "is_available": true,
+    "created_at": "2026-12-10T15:24:00.277Z"
+  }
+},
+{
+  "model": "menu.fooditem",
+  "pk": 9,
+  "fields": {
+    "restaurant": 5,
+    "name": "Basmati Chicken Biryani",
+    "description": "",
+    "price": "349.99",
+    "image": "food_items/Basmati_Biryani.jfif",
+    "is_available": true,
+    "created_at": "2026-12-10T15:24:34.256Z"
+  }
+}
+]
