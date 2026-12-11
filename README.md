@@ -69,3 +69,8 @@ Every group member should make commits using their own GitHub account. Do not cl
 - This is an academic development build. `DEBUG=True` and the development secret key must be changed before public production deployment.
 - Bootstrap is loaded from its CDN, so the layout uses an internet connection for Bootstrap styling.
 - The database file is included as an initial empty SQLite database. Run migrations before first use.
+## Project Testing
+
+- Checked restaurant listings.
+- Checked food item listings.
+- Tested restaurant and food images.
