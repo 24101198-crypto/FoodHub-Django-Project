@@ -59,7 +59,7 @@ button, input[type="submit"], .btn {
     padding: 10px 20px;
     cursor: pointer;
 }
-ss
+
 button:hover, input[type="submit"]:hover, .btn:hover {
     background-color: #c2410c;
 }
